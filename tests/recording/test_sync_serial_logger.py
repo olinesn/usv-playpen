@@ -29,10 +29,9 @@ from usv_playpen.recording.sync_serial_logger import (
     resolve_sync_logger,
 )
 
-# The first bytes of two real CoolTerm captures (falkner/Bartul/Data, sessions
-# 20240307_160336 and 20260421_182605). The first started mid-line, as about a
-# third of the lab's captures do; synchronize_files.py skips the first three
-# lines for this reason.
+# The first bytes of two real CoolTerm captures from the lab. The first started
+# mid-line, as about a third of the lab's captures do; synchronize_files.py
+# skips the first three lines for this reason.
 REAL_CAPTURE_PARTIAL_START = b'\n2\r\n557\r\n343\r\n423\r\n273\r\n1361\r\n492\r\n1296\r\n378\r\n'
 REAL_CAPTURE_CLEAN_START = b'1223\r\n805\r\n1139\r\n509\r\n1218\r\n880\r\n1194\r\n962\r\n'
 
